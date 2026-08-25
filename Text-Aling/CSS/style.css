@@ -1,0 +1,67 @@
+/* Tex-aling es la propiedad que 
+nos permite alinear horizontalmente 
+el contenido de un elemento de bloque
+siempre que el contenido NO TENGA
+ANCHO DECLARADO
+
+Acepta 4 posibles valores
+    tex-aling-left; -> Alinea el contenido
+    a la izquierda
+    text-aling:rigth -> Alinea el contenido
+    a la derecha
+    text-aling:center ; ->Alinea el contenido al centro
+    text-aling:justify ; ->Alinea el contenido
+    de forma justificada.No es recomendable usarlo
+
+
+
+
+*/
+
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #333;
+    color: #fff;
+}
+.text{
+    text-align:justify;
+}
+
+.box{
+  background-color: #666;
+  width: 100px;
+  padding: 10px 0;
+  margin: 20px;
+  border: 2px solid lightcoral;
+  text-align: center;
+  margin-left:auto;
+  margin-right: auto;
+  
+}
+
+.link{
+ color: #fff;
+ display: block;
+ text-align: center;
+ margin-bottom: 20px;
+ width: 100px;
+ margin-left: auto;
+ margin-right: auto;
+}
+
+.img{
+    /* por defecto las imagenes son inline block */
+    width: 400px;
+    display: block;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+
+ 
