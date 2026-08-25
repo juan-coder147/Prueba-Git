@@ -1,0 +1,104 @@
+/*SELECTORES
+/* 
+Selectores Simples
+      Selectores elementales
+          Selector universal>*
+          selector de tipo o etiqueta>Nombre de la etiqueta
+      Selectores de atributo
+           id> del elemento
+           clase ->clase del elemento
+           otros atributos
+           [atributo]
+           [atributo=valor]
+           [atributo^=valor] comprueba si empieza
+           [atribto*=valor] comprueba si existe en cualquier luga
+           [atributo$=valor] comprueba que termine  
+           [atributo/=valor]
+           Selectores Compuestos
+
+                  Selectores Agrupados
+                  Selectores Combinadores
+                       selector descendiente
+                       selector de hermano siguiente +
+                       selector de hermanos siguientes ~
+                       selector de hijo directo > ->sel
+                 Pseudoclases- Pseudoelementos       
+*/
+/* *{
+    background-color: coral;
+}
+
+h1{
+    background-color: lightcyan;
+}
+p{
+    background-color: lightgreen;
+}
+ul{
+    background-color: red;
+}
+li{
+    background-color: blue;
+} */
+/* no se recomienda dar estilos con id */
+/* #Title{
+    background-color: lightgreen;
+} */
+/* .Title{
+      background-color: lightcoral;
+}
+.text{
+    background-color: limegreen;
+} */
+/* [href= "https://www.google.com/"]{
+
+    background-color: red;
+}
+[href]{
+    background-color: mediumorchid ;
+}
+[href^=color]{
+    background-color:blue;
+}
+
+[href*=color]{
+    background-color:rgb(18, 189, 132);
+}
+
+[href*=modo]{
+   background-color: pink;
+}
+[href$="rojo"]{
+    background-color: blueviolet;
+}
+[lang|="en"]{
+    background-color:magenta ;
+
+}  */
+
+/* Selectores Agrupados */
+/* .text,
+.text-2,
+.text-3,
+.text-4{
+  background-color: aqua;
+}
+   
+   /*selectores combinadores  */
+     
+  /* atra ves del parrafo seleccionamos el hermanno  */
+  /* .text-2 + .title2{
+    background-color: tomato;
+  }
+
+  .text-2 ~ p{
+    background-color: teal;
+  } */
+
+  /* descendientes */
+  /* hijos directos */
+  .container > p {
+    background-color: thistle;
+  }
+
+  
